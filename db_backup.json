@@ -1,7 +1,7 @@
 {
-  "version": 1793916772,
-  "updated_at": "2026-11-05T14:12:52Z",
-  "updated_by": "BACKUP PC 1",
+  "version": 1796054192,
+  "updated_at": "2026-11-30T18:56:32Z",
+  "updated_by": "home-pc",
   "tables": {
     "users": [
       {
@@ -12,7 +12,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-10-25 07:47:49",
+        "last_seen": "2026-11-30 18:56:09",
         "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-08-03 13:31:29",
@@ -31,9 +31,9 @@
         "role": "admin",
         "parent_id": null,
         "invite_code": null,
-        "last_seen": "2026-10-25 06:37:17",
+        "last_seen": "2026-08-23 22:11:22",
         "battery_level": 100,
-        "is_online": 0,
+        "is_online": 1,
         "created_at": "2026-08-03 14:13:00",
         "admin_active": 0,
         "app_visible": 0,
@@ -50,15 +50,15 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-10-02 22:15:12",
+        "last_seen": "2026-08-22 22:19:07",
         "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-08-03 21:06:43",
-        "admin_active": 1,
+        "admin_active": 0,
         "app_visible": 0,
         "device_owner": 0,
         "ui_locked": 0,
-        "a11y_enabled": 1,
+        "a11y_enabled": 0,
         "is_blocked": 0
       },
       {
@@ -107,9 +107,9 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "ckp4LATM8Ms",
-        "last_seen": "2026-10-04 05:04:56",
+        "last_seen": "2026-08-26 18:42:29",
         "battery_level": 100,
-        "is_online": 0,
+        "is_online": 1,
         "created_at": "2026-08-22 22:09:55",
         "admin_active": null,
         "app_visible": null,
@@ -126,8 +126,8 @@
         "role": "child",
         "parent_id": 22,
         "invite_code": null,
-        "last_seen": "2026-09-27 19:26:16",
-        "battery_level": 100,
+        "last_seen": "2026-08-28 17:59:57",
+        "battery_level": 99,
         "is_online": 1,
         "created_at": "2026-08-22 22:21:39",
         "admin_active": 1,
@@ -145,7 +145,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "q-EcNkAl2dU",
-        "last_seen": "2026-09-14 09:35:05",
+        "last_seen": null,
         "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-09-14 09:26:18",
@@ -164,15 +164,15 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-10-31 04:38:43",
-        "battery_level": 1,
+        "last_seen": null,
+        "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-10-23 12:55:21",
-        "admin_active": 1,
-        "app_visible": 1,
-        "device_owner": 0,
+        "admin_active": null,
+        "app_visible": null,
+        "device_owner": null,
         "ui_locked": 0,
-        "a11y_enabled": 1,
+        "a11y_enabled": 0,
         "is_blocked": 0
       }
     ],
@@ -207,7 +207,7 @@
         "duration_days": 1,
         "parent_id": 1,
         "activated_at": "2026-08-22T11:30:37.663301",
-        "expires_at": "2027-10-17T18:14:14.480445",
+        "expires_at": "2026-12-03T18:56:30.998580",
         "is_active": 1,
         "created_at": "2026-08-22 11:30:16"
       },
@@ -218,7 +218,7 @@
         "duration_days": 1,
         "parent_id": 22,
         "activated_at": "2026-08-22T22:09:55.484318",
-        "expires_at": "2026-09-30T19:22:46.249131",
+        "expires_at": "2026-08-24T22:11:22.459466",
         "is_active": 1,
         "created_at": "2026-08-22 22:09:55"
       },
@@ -229,9 +229,9 @@
         "duration_days": 1,
         "parent_id": 24,
         "activated_at": "2026-09-14T09:26:18.365305",
-        "expires_at": "2026-09-30T19:22:48.180223",
+        "expires_at": "2026-09-15T09:26:18.365305",
         "is_active": 1,
-        "created_at": "2026-09-14 09:26:18"
+        "created_at": "2026-09-21 17:41:58"
       }
     ],
     "geofences": [],
@@ -287,8 +287,8 @@
       },
       {
         "child_id": 23,
-        "disguise": "weather",
-        "updated_at": "2026-08-28 18:22:05"
+        "disguise": "calculator",
+        "updated_at": "2026-08-23 06:23:07"
       },
       {
         "child_id": 25,
