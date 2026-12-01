@@ -1,6 +1,6 @@
 {
-  "version": 1796096459,
-  "updated_at": "2026-12-01T06:40:59Z",
+  "version": 1796097083,
+  "updated_at": "2026-12-01T06:51:23Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -12,7 +12,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-12-01 05:12:08",
+        "last_seen": "2026-12-01 06:46:15",
         "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-08-03 13:31:29",
@@ -50,9 +50,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-01 06:31:23",
+        "last_seen": "2026-12-01 06:41:24",
         "battery_level": 32,
-        "is_online": 1,
+        "is_online": 0,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
         "app_visible": 1,
