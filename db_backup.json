@@ -1,6 +1,6 @@
 {
-  "version": 1797012748,
-  "updated_at": "2026-12-11T21:12:28Z",
+  "version": 1797013045,
+  "updated_at": "2026-12-11T21:17:25Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -50,7 +50,7 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-11 21:01:49",
+        "last_seen": "2026-12-11 21:14:40",
         "battery_level": 68,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
@@ -183,15 +183,15 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": null,
-        "battery_level": 100,
-        "is_online": 0,
+        "last_seen": "2026-12-11 21:16:58",
+        "battery_level": 48,
+        "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
-        "admin_active": null,
-        "app_visible": null,
-        "device_owner": null,
-        "ui_locked": 0,
-        "a11y_enabled": 0,
+        "admin_active": 1,
+        "app_visible": 0,
+        "device_owner": 1,
+        "ui_locked": 1,
+        "a11y_enabled": 1,
         "is_blocked": 0
       }
     ],
@@ -313,6 +313,11 @@
         "child_id": 25,
         "disguise": "timer",
         "updated_at": "2026-10-24 17:46:09"
+      },
+      {
+        "child_id": 26,
+        "disguise": "cleaner",
+        "updated_at": "2026-12-11 21:15:54"
       }
     ],
     "last_locations": [
@@ -355,6 +360,16 @@
         "speed": 0.0,
         "altitude": null,
         "timestamp": "2026-11-30 22:20:32"
+      },
+      {
+        "id": 1416,
+        "child_id": 26,
+        "latitude": -1.45052,
+        "longitude": 36.97123333333333,
+        "accuracy": 17.0,
+        "speed": 0.0,
+        "altitude": null,
+        "timestamp": "2026-12-11 21:16:29"
       }
     ],
     "pending_commands": [
@@ -1467,6 +1482,50 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-11-30 19:09:58",
+        "completed_at": null
+      },
+      {
+        "id": 1033,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "take_photo",
+        "params": "{\"camera\": \"front\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-11 21:17:16",
+        "completed_at": null
+      },
+      {
+        "id": 1034,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "take_photo",
+        "params": "{\"camera\": \"front\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-11 21:17:19",
+        "completed_at": null
+      },
+      {
+        "id": 1035,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "take_photo",
+        "params": "{\"camera\": \"front\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-11 21:17:22",
+        "completed_at": null
+      },
+      {
+        "id": 1036,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "take_photo",
+        "params": "{\"camera\": \"front\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-11 21:17:25",
         "completed_at": null
       }
     ]
