@@ -1,6 +1,6 @@
 {
-  "version": 1797165701,
-  "updated_at": "2026-12-13T15:41:41Z",
+  "version": 1797166319,
+  "updated_at": "2026-12-13T15:51:59Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -183,7 +183,7 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-13 15:40:24",
+        "last_seen": "2026-12-13 15:49:10",
         "battery_level": 12,
         "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
