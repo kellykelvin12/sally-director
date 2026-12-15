@@ -1,6 +1,6 @@
 {
-  "version": 1797313311,
-  "updated_at": "2026-12-15T08:41:51Z",
+  "version": 1797313939,
+  "updated_at": "2026-12-15T08:52:19Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -12,7 +12,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-12-15 08:10:47",
+        "last_seen": "2026-12-15 08:43:10",
         "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-08-03 13:31:29",
@@ -50,8 +50,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-15 08:41:32",
-        "battery_level": 31,
+        "last_seen": "2026-12-15 08:48:51",
+        "battery_level": 30,
         "is_online": 0,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
@@ -329,16 +329,6 @@
         "timestamp": "2026-09-27 05:02:17"
       },
       {
-        "id": 1443,
-        "child_id": 3,
-        "latitude": -1.4560972999999997,
-        "longitude": 36.97209079999999,
-        "accuracy": 3110.949462890625,
-        "speed": 0.0,
-        "altitude": null,
-        "timestamp": "2026-12-14 23:28:32"
-      },
-      {
         "id": 1523,
         "child_id": 26,
         "latitude": -1.3977266666666668,
@@ -347,6 +337,16 @@
         "speed": 0.0,
         "altitude": null,
         "timestamp": "2026-12-15 08:21:34"
+      },
+      {
+        "id": 1524,
+        "child_id": 3,
+        "latitude": -1.4562103,
+        "longitude": 36.97204119999999,
+        "accuracy": 5836.66259765625,
+        "speed": 0.0,
+        "altitude": null,
+        "timestamp": "2026-12-15 08:48:50"
       }
     ],
     "pending_commands": [
