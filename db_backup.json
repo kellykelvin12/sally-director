@@ -1,6 +1,6 @@
 {
-  "version": 1797404336,
-  "updated_at": "2026-12-16T09:58:56Z",
+  "version": 1797404978,
+  "updated_at": "2026-12-16T10:09:38Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -50,8 +50,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 09:57:59",
-        "battery_level": 86,
+        "last_seen": "2026-12-16 10:07:33",
+        "battery_level": 85,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
@@ -164,9 +164,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 09:57:14",
-        "battery_level": 96,
-        "is_online": 1,
+        "last_seen": "2026-12-16 10:07:16",
+        "battery_level": 95,
+        "is_online": 0,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
         "app_visible": 0,
@@ -329,16 +329,6 @@
         "timestamp": "2026-09-27 05:02:17"
       },
       {
-        "id": 1622,
-        "child_id": 26,
-        "latitude": -1.3976716666666666,
-        "longitude": 36.944624999999995,
-        "accuracy": 8.899999618530273,
-        "speed": 0.0,
-        "altitude": null,
-        "timestamp": "2026-12-16 09:50:13"
-      },
-      {
         "id": 1623,
         "child_id": 3,
         "latitude": -1.4561984,
@@ -347,6 +337,16 @@
         "speed": 0.0,
         "altitude": null,
         "timestamp": "2026-12-16 09:56:07"
+      },
+      {
+        "id": 1624,
+        "child_id": 26,
+        "latitude": -1.3984566666666667,
+        "longitude": 36.94475666666666,
+        "accuracy": 189.1999969482422,
+        "speed": 0.0,
+        "altitude": null,
+        "timestamp": "2026-12-16 10:03:35"
       }
     ],
     "pending_commands": [
@@ -1283,6 +1283,28 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-16 06:02:01",
+        "completed_at": null
+      },
+      {
+        "id": 1158,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "play_sound",
+        "params": null,
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-16 10:08:48",
+        "completed_at": null
+      },
+      {
+        "id": 1159,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "stop_sound",
+        "params": null,
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-16 10:09:05",
         "completed_at": null
       }
     ]
