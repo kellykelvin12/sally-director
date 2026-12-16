@@ -1,6 +1,6 @@
 {
-  "version": 1797405615,
-  "updated_at": "2026-12-16T10:20:15Z",
+  "version": 1797406257,
+  "updated_at": "2026-12-16T10:30:57Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -50,7 +50,7 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 10:17:03",
+        "last_seen": "2026-12-16 10:27:21",
         "battery_level": 85,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
@@ -164,9 +164,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 10:07:16",
-        "battery_level": 95,
-        "is_online": 0,
+        "last_seen": "2026-12-16 10:30:45",
+        "battery_level": 93,
+        "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
         "app_visible": 0,
@@ -339,14 +339,14 @@
         "timestamp": "2026-12-16 09:56:07"
       },
       {
-        "id": 1624,
+        "id": 1628,
         "child_id": 26,
-        "latitude": -1.3984566666666667,
-        "longitude": 36.94475666666666,
-        "accuracy": 189.1999969482422,
+        "latitude": -1.3979499999999998,
+        "longitude": 36.94468333333334,
+        "accuracy": 7.699999809265137,
         "speed": 0.0,
         "altitude": null,
-        "timestamp": "2026-12-16 10:03:35"
+        "timestamp": "2026-12-16 10:30:45"
       }
     ],
     "pending_commands": [
@@ -1305,6 +1305,17 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-16 10:09:05",
+        "completed_at": null
+      },
+      {
+        "id": 1160,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "take_photo",
+        "params": "{\"camera\": \"front\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-16 10:23:56",
         "completed_at": null
       }
     ]
