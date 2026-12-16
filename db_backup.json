@@ -1,6 +1,6 @@
 {
-  "version": 1797403699,
-  "updated_at": "2026-12-16T09:48:19Z",
+  "version": 1797404336,
+  "updated_at": "2026-12-16T09:58:56Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -12,9 +12,9 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-12-16 06:53:11",
+        "last_seen": "2026-12-16 09:57:29",
         "battery_level": 100,
-        "is_online": 0,
+        "is_online": 1,
         "created_at": "2026-08-03 13:31:29",
         "admin_active": null,
         "app_visible": null,
@@ -50,8 +50,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 09:46:50",
-        "battery_level": 88,
+        "last_seen": "2026-12-16 09:57:59",
+        "battery_level": 86,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
@@ -164,8 +164,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 07:51:25",
-        "battery_level": 98,
+        "last_seen": "2026-12-16 09:57:14",
+        "battery_level": 96,
         "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
@@ -329,24 +329,24 @@
         "timestamp": "2026-09-27 05:02:17"
       },
       {
-        "id": 1608,
-        "child_id": 3,
-        "latitude": -1.4560944,
-        "longitude": 36.9720947,
-        "accuracy": 56.099998474121094,
+        "id": 1622,
+        "child_id": 26,
+        "latitude": -1.3976716666666666,
+        "longitude": 36.944624999999995,
+        "accuracy": 8.899999618530273,
         "speed": 0.0,
         "altitude": null,
-        "timestamp": "2026-12-16 03:34:33"
+        "timestamp": "2026-12-16 09:50:13"
       },
       {
-        "id": 1621,
-        "child_id": 26,
-        "latitude": -1.3976700000000002,
-        "longitude": 36.944515,
-        "accuracy": 7.800000190734863,
+        "id": 1623,
+        "child_id": 3,
+        "latitude": -1.4561984,
+        "longitude": 36.9720467,
+        "accuracy": 30.0,
         "speed": 0.0,
         "altitude": null,
-        "timestamp": "2026-12-16 07:49:27"
+        "timestamp": "2026-12-16 09:56:07"
       }
     ],
     "pending_commands": [
