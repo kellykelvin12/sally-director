@@ -1,6 +1,6 @@
 {
-  "version": 1797469985,
-  "updated_at": "2026-12-17T04:13:05Z",
+  "version": 1797470612,
+  "updated_at": "2026-12-17T04:23:32Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -12,7 +12,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-12-17 04:07:10",
+        "last_seen": "2026-12-17 04:22:03",
         "battery_level": 100,
         "is_online": 1,
         "created_at": "2026-08-03 13:31:29",
@@ -50,9 +50,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-17 04:11:07",
+        "last_seen": "2026-12-17 04:19:05",
         "battery_level": 34,
-        "is_online": 0,
+        "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
         "app_visible": 0,
@@ -164,9 +164,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-16 17:43:05",
-        "battery_level": 79,
-        "is_online": 1,
+        "last_seen": "2026-12-17 04:23:14",
+        "battery_level": 77,
+        "is_online": 0,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
         "app_visible": 0,
@@ -1316,6 +1316,17 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-16 10:23:56",
+        "completed_at": null
+      },
+      {
+        "id": 1176,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "vibrate",
+        "params": "{\"count\": 5}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-17 04:22:10",
         "completed_at": null
       }
     ]
