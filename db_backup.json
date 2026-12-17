@@ -1,6 +1,6 @@
 {
-  "version": 1797483783,
-  "updated_at": "2026-12-17T08:03:03Z",
+  "version": 1797484410,
+  "updated_at": "2026-12-17T08:13:30Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -14,7 +14,7 @@
         "invite_code": "8GonErTcg_I",
         "last_seen": "2026-12-17 07:34:27",
         "battery_level": 100,
-        "is_online": 1,
+        "is_online": 0,
         "created_at": "2026-08-03 13:31:29",
         "admin_active": null,
         "app_visible": null,
@@ -50,8 +50,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-17 08:01:08",
-        "battery_level": 26,
+        "last_seen": "2026-12-17 08:13:19",
+        "battery_level": 22,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
@@ -164,8 +164,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-17 07:37:35",
-        "battery_level": 75,
+        "last_seen": "2026-12-17 08:12:34",
+        "battery_level": 74,
         "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
@@ -339,14 +339,14 @@
         "timestamp": "2026-12-16 17:46:44"
       },
       {
-        "id": 1694,
+        "id": 1695,
         "child_id": 26,
-        "latitude": -1.3975816666666667,
-        "longitude": 36.945431666666664,
-        "accuracy": 7.800000190734863,
-        "speed": 0.5497233271598816,
+        "latitude": -1.39676,
+        "longitude": 36.94301166666666,
+        "accuracy": 13.699999809265137,
+        "speed": 11.532866477966309,
         "altitude": null,
-        "timestamp": "2026-12-17 07:27:28"
+        "timestamp": "2026-12-17 08:12:17"
       }
     ],
     "pending_commands": [
