@@ -1,6 +1,6 @@
 {
-  "version": 1797669367,
-  "updated_at": "2026-12-19T11:36:07Z",
+  "version": 1797669989,
+  "updated_at": "2026-12-19T11:46:29Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -50,8 +50,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-19 11:35:26",
-        "battery_level": 87,
+        "last_seen": "2026-12-19 11:44:38",
+        "battery_level": 86,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
@@ -164,7 +164,7 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-19 11:33:48",
+        "last_seen": "2026-12-19 11:46:08",
         "battery_level": 54,
         "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
