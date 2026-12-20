@@ -1,6 +1,6 @@
 {
-  "version": 1797743577,
-  "updated_at": "2026-12-20T08:12:57Z",
+  "version": 1797744194,
+  "updated_at": "2026-12-20T08:23:14Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -12,7 +12,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-12-20 08:08:11",
+        "last_seen": "2026-12-20 08:23:10",
         "battery_level": 100,
         "is_online": 1,
         "created_at": "2026-08-03 13:31:29",
@@ -50,7 +50,7 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-20 08:08:13",
+        "last_seen": "2026-12-20 08:22:17",
         "battery_level": 69,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
@@ -164,9 +164,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-20 08:11:15",
-        "battery_level": 74,
-        "is_online": 1,
+        "last_seen": "2026-12-20 08:23:09",
+        "battery_level": 73,
+        "is_online": 0,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
         "app_visible": 0,
@@ -1437,127 +1437,6 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-20 08:08:11",
-        "completed_at": null
-      },
-      {
-        "id": 1270,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:10:46",
-        "completed_at": null
-      },
-      {
-        "id": 1271,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:10:49",
-        "completed_at": null
-      },
-      {
-        "id": 1272,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:10:52",
-        "completed_at": null
-      },
-      {
-        "id": 1273,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:10:55",
-        "completed_at": null
-      },
-      {
-        "id": 1274,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:10:58",
-        "completed_at": null
-      },
-      {
-        "id": 1275,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:11:01",
-        "completed_at": null
-      },
-      {
-        "id": 1276,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:11:04",
-        "completed_at": null
-      },
-      {
-        "id": 1277,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:11:07",
-        "completed_at": null
-      },
-      {
-        "id": 1279,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:11:13",
-        "completed_at": null
-      },
-      {
-        "id": 1280,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:11:16",
-        "completed_at": null
-      },
-      {
-        "id": 1281,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "take_photo",
-        "params": "{\"camera\": \"front\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:11:19",
         "completed_at": null
       }
     ]
