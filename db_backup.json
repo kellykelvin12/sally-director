@@ -1,6 +1,6 @@
 {
-  "version": 1797744810,
-  "updated_at": "2026-12-20T08:33:30Z",
+  "version": 1797745426,
+  "updated_at": "2026-12-20T08:43:46Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -50,7 +50,7 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-20 08:28:47",
+        "last_seen": "2026-12-20 08:40:54",
         "battery_level": 68,
         "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
@@ -164,9 +164,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-20 08:32:50",
+        "last_seen": "2026-12-20 08:43:41",
         "battery_level": 73,
-        "is_online": 0,
+        "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
         "app_visible": 0,
@@ -1462,94 +1462,6 @@
         "completed_at": null
       },
       {
-        "id": 1286,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217191722.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:26:10",
-        "completed_at": null
-      },
-      {
-        "id": 1287,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217191708.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:26:11",
-        "completed_at": null
-      },
-      {
-        "id": 1289,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217191656.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:26:13",
-        "completed_at": null
-      },
-      {
-        "id": 1290,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217190748.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:26:14",
-        "completed_at": null
-      },
-      {
-        "id": 1291,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144910.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:26:16",
-        "completed_at": null
-      },
-      {
-        "id": 1292,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144910.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:27:01",
-        "completed_at": null
-      },
-      {
-        "id": 1293,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144910.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:27:08",
-        "completed_at": null
-      },
-      {
-        "id": 1294,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144908.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:27:37",
-        "completed_at": null
-      },
-      {
         "id": 1295,
         "child_id": 26,
         "parent_id": 1,
@@ -1558,17 +1470,6 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-20 08:28:26",
-        "completed_at": null
-      },
-      {
-        "id": 1296,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144910.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:28:40",
         "completed_at": null
       },
       {
@@ -1594,28 +1495,6 @@
         "completed_at": null
       },
       {
-        "id": 1299,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217191722.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:30:01",
-        "completed_at": null
-      },
-      {
-        "id": 1300,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217191728.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:30:08",
-        "completed_at": null
-      },
-      {
         "id": 1301,
         "child_id": 26,
         "parent_id": 1,
@@ -1624,17 +1503,6 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-20 08:30:39",
-        "completed_at": null
-      },
-      {
-        "id": 1302,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144908.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:31:09",
         "completed_at": null
       },
       {
@@ -1649,28 +1517,6 @@
         "completed_at": null
       },
       {
-        "id": 1304,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144908.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:32:14",
-        "completed_at": null
-      },
-      {
-        "id": 1305,
-        "child_id": 26,
-        "parent_id": 1,
-        "command": "get_file",
-        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261218144908.jpg\"}",
-        "status": "pending",
-        "result": null,
-        "created_at": "2026-12-20 08:33:03",
-        "completed_at": null
-      },
-      {
         "id": 1306,
         "child_id": 26,
         "parent_id": 1,
@@ -1679,6 +1525,17 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-20 08:33:07",
+        "completed_at": null
+      },
+      {
+        "id": 1307,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "get_file",
+        "params": "{\"path\": \"/storage/emulated/0/DCIM/Camera/IMG20261217191708.jpg\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-20 08:34:22",
         "completed_at": null
       }
     ]
