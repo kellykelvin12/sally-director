@@ -1,6 +1,6 @@
 {
-  "version": 1797901503,
-  "updated_at": "2026-12-22T04:05:03Z",
+  "version": 1797902118,
+  "updated_at": "2026-12-22T04:15:18Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -12,7 +12,7 @@
         "role": "parent",
         "parent_id": null,
         "invite_code": "8GonErTcg_I",
-        "last_seen": "2026-12-21 13:34:09",
+        "last_seen": "2026-12-22 04:13:02",
         "battery_level": 100,
         "is_online": 0,
         "created_at": "2026-08-03 13:31:29",
@@ -50,9 +50,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-22 04:04:17",
+        "last_seen": "2026-12-22 04:05:17",
         "battery_level": 34,
-        "is_online": 1,
+        "is_online": 0,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
         "app_visible": 0,
@@ -164,8 +164,8 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-22 04:04:24",
-        "battery_level": 57,
+        "last_seen": "2026-12-22 04:14:26",
+        "battery_level": 56,
         "is_online": 1,
         "created_at": "2026-12-11 21:12:27",
         "admin_active": 1,
@@ -1547,6 +1547,17 @@
         "status": "pending",
         "result": null,
         "created_at": "2026-12-20 08:45:27",
+        "completed_at": null
+      },
+      {
+        "id": 1323,
+        "child_id": 26,
+        "parent_id": 1,
+        "command": "lock_with_message",
+        "params": "{\"message\": \"Phone locked by parent\"}",
+        "status": "pending",
+        "result": null,
+        "created_at": "2026-12-22 04:13:30",
         "completed_at": null
       }
     ]
