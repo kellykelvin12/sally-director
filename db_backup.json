@@ -1,6 +1,6 @@
 {
-  "version": 1798542940,
-  "updated_at": "2026-12-29T14:15:40Z",
+  "version": 1798543571,
+  "updated_at": "2026-12-29T14:26:11Z",
   "updated_by": "home-pc",
   "tables": {
     "users": [
@@ -50,9 +50,9 @@
         "role": "child",
         "parent_id": 1,
         "invite_code": null,
-        "last_seen": "2026-12-29 14:12:50",
-        "battery_level": 91,
-        "is_online": 0,
+        "last_seen": "2026-12-29 14:24:59",
+        "battery_level": 90,
+        "is_online": 1,
         "created_at": "2026-08-03 21:06:43",
         "admin_active": 1,
         "app_visible": 0,
