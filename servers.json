@@ -7,9 +7,10 @@
     },
     {
       "name": "home-pc",
-      "url": "https://desktop-8936018.tail8c96fc.ts.net",
-      "last_seen": "2026-12-30T15:28:56Z"
+      "url": "http://desktop-8936018.tail8c96fc.ts.net:8002",
+      "last_seen": "2026-12-30T15:33:44Z",
+      "tailnet_url": "http://desktop-8936018.tail8c96fc.ts.net:8002"
     }
   ],
-  "updated_at": "2026-12-30T15:28:56Z"
+  "updated_at": "2026-12-30T15:33:44Z"
 }
